@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+examples/out/
+qa_out/
+photos_tmp/
+*.pdf
+*.tmp
+.DS_Store
+Thumbs.db
